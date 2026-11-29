@@ -1,5 +1,5 @@
 # UHH_EEEP
-Materials for Stata Tutorials of Empirical Evaluation of Economic Policy course at University of Hamburg (2024).
+Materials for Stata Tutorials of Empirical Evaluation of Economic Policy course at University of Hamburg.
 
 The folder **Materials** contains a subfolder for each of the four tutorials. Each subfolder **TutorialX_Topic** consists of four things:
 
